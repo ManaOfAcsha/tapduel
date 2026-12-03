@@ -1,0 +1,30 @@
+{
+  "base": {
+    "ground": 540
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "opp": {
+      "on": "ground",
+      "air": true
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "horizon": 405
+    },
+    "bg2": {
+      "src": "hand",
+      "horizon": 405
+    },
+    "bg3": {
+      "src": "hand",
+      "horizon": 405
+    }
+  },
+  "note": "세 배경 같은 구도. 눈으로 확인: 모래밭은 y≈405(지평선)~640, 두 캐릭터 발 540 은 모래 한가운데, 그림자 있음. 뱀·돼지도 뜨지 않음."
+}

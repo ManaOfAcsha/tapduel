@@ -1,0 +1,44 @@
+{
+  "base": {
+    "ground": 472
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "tag:hurdle": {
+      "on": "ground",
+      "shadow": true,
+      "scale": [
+        0.3,
+        0.75
+      ]
+    },
+    "pic:goal": {
+      "on": "ground",
+      "tol": 8
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 526
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 526
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 526
+      }
+    }
+  },
+  "note": "세 배경은 같은 구도(색만 다름). 트랙 윗변 = 474, 코드가 긋는 레인 줄 = 505·540 → 달리는 레인 가운데 = 526."
+}

@@ -1,0 +1,49 @@
+{
+  "base": {
+    "ground": 404,
+    "floor": 526
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "tag:deck": {
+      "on": "floor",
+      "shadow": true
+    },
+    "pic:bow": {
+      "on": "free"
+    },
+    "pic:arrow": {
+      "on": "free"
+    },
+    "pic:target": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 404,
+        "floor": 526
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 404,
+        "floor": 526
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 404,
+        "floor": 526
+      }
+    }
+  },
+  "note": "ground 404 = 코드가 그리는 나무 사대 윗면(발). floor 526 = 사대 다리가 닿는 풀밭(그림의 풀밭은 y480 아래 전부, 짚더미 밑 ≈520). 세 배경 모두 다리·그림자가 풀밭 위 — 확인. 캐릭터 왼쪽이 화면 가장자리에 살짝 닿음(ME_X=58, 손 위치가 판정 높이와 묶여 있어 그대로 둠)."
+}

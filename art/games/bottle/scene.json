@@ -1,0 +1,38 @@
+{
+  "base": {
+    "table": 478
+  },
+  "actors": {
+    "me": {
+      "on": "free"
+    },
+    "pic:jar": {
+      "on": "table",
+      "tol": 8
+    },
+    "pic:lid": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "table": 466
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "table": 466
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "table": 466
+      }
+    }
+  },
+  "note": "table = 조리대 윗면에서 병 밑이 놓이는 곳. 그림의 조리대 윗면은 y≈426~470(앞 턱 470). 코드 기준 478 은 앞 턱 밖으로 병이 삐져나와 보였다 → 466 으로 올림(병·뚜껑·캐릭터 한 덩어리). 캐릭터는 병 뒤에 서 있어 발이 안 보인다(free)."
+}

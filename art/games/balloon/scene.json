@@ -1,0 +1,39 @@
+{
+  "base": {
+    "ground": 590
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:pump": {
+      "on": "ground",
+      "tol": 8
+    },
+    "pic:balloon": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 590
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 590
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 590
+      }
+    }
+  },
+  "note": "풀밭은 y 495~608, 그 아래는 흙 띠. 발 590·펌프 밑 588 은 풀밭 위, 풍선은 줄에 매달려 뜬다 — 세 배경 확인, 그대로 둠."
+}

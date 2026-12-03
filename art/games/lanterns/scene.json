@@ -1,0 +1,37 @@
+{
+  "base": {
+    "ground": 566
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "pic:lantern": {
+      "on": "free"
+    },
+    "pic:lit": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 566
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 566
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 566
+      }
+    }
+  },
+  "note": "연못 돌 테두리 y 495~530, 풀 띠, 그 아래 흙길 y 548~600. 발 566 은 흙길 위, 등불은 들보(y 200~235)에 줄로 매달림 — 세 배경 확인, 그대로 둠."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "티격태격",
+  "short_name": "티격태격",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff8e1",
+  "theme_color": "#ffd84d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

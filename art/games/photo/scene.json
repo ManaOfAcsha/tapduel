@@ -1,0 +1,42 @@
+{
+  "base": {
+    "ground": 608
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:bush": {
+      "on": "free"
+    },
+    "pic:camera": {
+      "on": "free"
+    },
+    "pic:critter": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 608
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 608
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 608
+      },
+      "note": "눈밭인데 덤불 그림은 초록 그대로다(배경 속 덤불·바위는 눈이 덮임). 배치 문제는 아님 — 맞추려면 눈 덮인 덤불 그림이 따로 필요."
+    }
+  },
+  "note": "들판은 y 355~640. 나는 화면 아래 앞쪽 덤불(밑 652) 뒤에 숨어 카메라를 든 구도라 발(608)은 덤불에 가려 안 보인다 — 의도된 가림. 뷰파인더 속 덤불 셋(밑 444)은 들판 위 — 확인, 그대로 둠."
+}

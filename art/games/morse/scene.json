@@ -1,0 +1,46 @@
+{
+  "base": {
+    "ground": 520,
+    "sea": 412
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:lighthouse": {
+      "on": "sea",
+      "tol": 8
+    },
+    "pic:boat": {
+      "on": "free"
+    },
+    "pic:flashlight": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 520,
+        "sea": 412
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 520,
+        "sea": 412
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 520,
+        "sea": 412
+      }
+    }
+  },
+  "note": "부두 널빤지는 난간 아래 y≈498부터. 발 520 = 널빤지 위. 등대 밑(412)·배(400, 출렁임)는 난간 윗단(≈418) 바로 위 바다에 놓인다. 떨어뜨린 손전등 527 = 널빤지 위. 세 배경 확인, 손댄 것 없음."
+}

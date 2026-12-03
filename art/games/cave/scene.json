@@ -1,0 +1,37 @@
+{
+  "base": {
+    "ground": 329
+  },
+  "actors": {
+    "me": {
+      "on": "free"
+    },
+    "pic:plane": {
+      "on": "free"
+    },
+    "pic:crystal": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 329
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 329
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 329
+      }
+    }
+  },
+  "note": "비행기를 타고 난다 — 서 있는 것이 없다. ground 329 는 바닥이 아니라 출발 높이(코드 상수)일 뿐. 수정(crystal)은 굴 벽에 박힌 장식. 세 배경 확인, 손댄 것 없음."
+}

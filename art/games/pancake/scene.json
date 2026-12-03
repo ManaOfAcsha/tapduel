@@ -1,0 +1,59 @@
+{
+  "base": {
+    "ground": 480,
+    "stove": 495
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true,
+      "tol": 10
+    },
+    "pic:pan": {
+      "on": "stove",
+      "tol": 8
+    },
+    "pic:spatula": {
+      "on": "free"
+    },
+    "pic:cake_raw": {
+      "on": "free"
+    },
+    "pic:cake_gold": {
+      "on": "free"
+    },
+    "pic:cake_burnt": {
+      "on": "free"
+    },
+    "pic:butter": {
+      "on": "free"
+    },
+    "pic:splat": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 480,
+        "stove": 495
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 480,
+        "stove": 495
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 480,
+        "stove": 495
+      }
+    }
+  },
+  "note": "ground = 코드가 그리는 발판 윗면(480, 그림의 조리대 윗변 478~480과 같은 높이). stove = 그림의 화구 삼발이(y 462~498) 위에 팬 밑변 495, 그 아래 코드 불꽃(밑 502) — 세 배경 모두 얹혀 보임. 남은 어긋남: 그림의 화구 가운데는 x≈178인데 팬 몸통 가운데는 144라 삼발이 오른쪽 30px이 팬 밖으로 나온다. 장면 전체를 옮기면 요리사가 화면 밖으로 잘려서 그대로 둠 — 배경을 다시 뽑는다면 화구를 x≈144에."
+}

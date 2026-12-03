@@ -1,0 +1,53 @@
+{
+  "base": {
+    "ground": 606,
+    "stand": 456
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "tag:stand": {
+      "on": "stand"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 600,
+        "stand": 488
+      },
+      "place": {
+        "me": {
+          "dy": -6
+        }
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 600,
+        "stand": 488
+      },
+      "place": {
+        "me": {
+          "dy": -6
+        }
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 600,
+        "stand": 488
+      },
+      "place": {
+        "me": {
+          "dy": -6
+        }
+      }
+    }
+  },
+  "note": "마루는 벽 밑 y≈470부터, 깔개 y≈480~590. 발은 시간 막대(610~)를 피해 600(place.me −6) — 깔개 앞 마루 위, 확인. 벽판 다리는 코드값 456에서 끝나 장난감 장 앞 허공에 떠 있었다 → 다리를 장 밑(≈482) 아래 마루 488까지 늘여 그린다(stand 선, 그리기 전용)."
+}

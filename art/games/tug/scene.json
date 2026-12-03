@@ -1,0 +1,44 @@
+{
+  "base": {
+    "ground": 488
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "tol": 12,
+      "air": true
+    },
+    "opp": {
+      "on": "ground",
+      "tol": 12,
+      "air": true
+    },
+    "pic:mud": {
+      "on": "free"
+    },
+    "pic:flag": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 488
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 488
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 488
+      }
+    }
+  },
+  "note": "그림은 지평선(y≈385) 아래가 전부 평평한 풀밭 — 발 488, 진흙 웅덩이 밑 513 모두 풀밭 한가운데. 줄을 당기며 몸을 눕히는 동안 발이 10px 내려간다(연출). 세 배경 모두 확인 — 고칠 것 없음."
+}

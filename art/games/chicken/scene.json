@@ -1,0 +1,48 @@
+{
+  "base": {
+    "ground": 454,
+    "opp": 476,
+    "ice": 486
+  },
+  "actors": {
+    "opp": {
+      "on": "opp"
+    },
+    "me": {
+      "on": "free"
+    },
+    "pic:shore": {
+      "on": "free"
+    },
+    "pic:ice": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 454,
+        "opp": 476,
+        "ice": 486
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 454,
+        "opp": 476,
+        "ice": 486
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 454,
+        "opp": 476,
+        "ice": 486
+      }
+    }
+  },
+  "note": "둑(shore 그림, 눈 윗면 ≈468~480)과 얼음판(윗면 ≈486)은 코드가 호수 물 위(물가선 ≈450 아래)에 그린다. 상대 발 476 = 둑 눈 위, 얼음 위 발 486 = 얼음 윗면 — 세 배경 확인. me 는 둑↔얼음을 뛰어 오가서 free. ground 454 는 뛰는 중 높이일 뿐 바닥이 아님. 손댄 것 없음."
+}

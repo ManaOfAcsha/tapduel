@@ -1,0 +1,47 @@
+{
+  "base": {
+    "ground": 345,
+    "table": 500
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:glass": {
+      "on": "table",
+      "tol": 8
+    },
+    "pic:plant": {
+      "on": "table",
+      "tol": 8
+    },
+    "pic:kettle": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 353,
+        "table": 508
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 353,
+        "table": 508
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 353,
+        "table": 508
+      }
+    }
+  },
+  "note": "table = 식탁 윗면에서 컵·책 더미 밑이 놓이는 곳, ground = 코드가 그리는 책 더미 윗면(발). 그림의 식탁 윗면은 y≈505~545. 코드 기준 500 은 식탁 뒤 모서리보다 위(벽 경계)에 걸려 살짝 떠 보였다 → 8px 내려 508(화분 510 과 같은 줄). 책·캐릭터·컵·주전자 한 덩어리."
+}

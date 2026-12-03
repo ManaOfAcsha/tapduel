@@ -1,0 +1,30 @@
+{
+  "base": {
+    "ground": 566
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:flag": {
+      "on": "ground",
+      "tol": 8
+    },
+    "pic:chick": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand"
+    },
+    "bg2": {
+      "src": "hand"
+    },
+    "bg3": {
+      "src": "hand"
+    }
+  },
+  "note": "세 배경 같은 구도. 눈으로 확인: 풀밭·모래 놀이터 y≈500~640, 캐릭터 발과 그네 기둥 밑(코드로 그림)이 566 으로 같은 선, 깃발 566."
+}

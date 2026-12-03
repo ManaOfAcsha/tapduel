@@ -1,0 +1,37 @@
+{
+  "base": {
+    "ground": 598
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "pic:watch": {
+      "on": "free"
+    },
+    "pic:cover": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    }
+  },
+  "note": "무대 바닥 띠는 y 578~635(걸레받이 줄 555~578). 발 598 은 바닥 위, 그림자 610 위에서 끝남 — 세 배경 확인, 그대로 둠. 시계·덮개는 화면 가운데 떠 있는 큰 표시물."
+}

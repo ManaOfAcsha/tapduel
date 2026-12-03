@@ -1,0 +1,41 @@
+{
+  "base": {
+    "ground": 590
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:basket": {
+      "on": "free"
+    },
+    "pic:pen": {
+      "on": "free"
+    },
+    "pic:chick": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 590
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 590
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 590
+      }
+    }
+  },
+  "note": "풀밭 y 230~560, 그 아래 흙길 y 560~615. 발 590 은 흙길 위, 바구니(밑 496)·우리·병아리는 풀밭 위 — 세 배경 확인, 그대로 둠."
+}

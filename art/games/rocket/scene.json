@@ -1,0 +1,42 @@
+{
+  "base": {
+    "ground": 598
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:pad": {
+      "on": "ground",
+      "tol": 8
+    },
+    "pic:rocket": {
+      "on": "free"
+    },
+    "pic:cloud": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    }
+  },
+  "note": "게임이 배경을 37px 올려 그린다 → 실제 화면의 풀밭 띠는 y 560~603(대조표 첫 칸의 빈 배경은 안 올린 그림이라 37px 낮게 보인다). 발 598·발사대 밑 599 는 풀밭 위 — 확인, 그대로. 고친 것: 아래 남는 띠(603~640)를 잔디색 한 가지로 칠하던 것을 같은 그림의 땅 아랫부분으로 채움(노을·눈 배경에서 띠가 따로 놀았다)."
+}

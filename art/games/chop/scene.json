@@ -1,0 +1,61 @@
+{
+  "base": {
+    "ground": 572
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:stump": {
+      "on": "ground",
+      "tol": 14,
+      "shadow": true
+    },
+    "pic:log": {
+      "on": "free"
+    },
+    "tag:hatchet": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 572
+      },
+      "place": {
+        "me": {
+          "dx": 22,
+          "scale": 0.9
+        }
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 572
+      },
+      "place": {
+        "me": {
+          "dx": 22,
+          "scale": 0.9
+        }
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 572
+      },
+      "place": {
+        "me": {
+          "dx": 22,
+          "scale": 0.9
+        }
+      }
+    }
+  },
+  "note": "그림의 풀밭(눈밭)은 숲 밑동 y≈473부터 화면 아래까지 평평한 빈터. 캐릭터 발 572, 그루터기 밑동 584(뿌리가 앞으로 12px 더 나옴)+바닥 그림자, 통나무 밑 490 = 그루터기 윗면. 세 배경 모두 빈터 한가운데에 서 있음 — 고칠 것 없음."
+}

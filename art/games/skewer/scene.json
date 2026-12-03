@@ -1,0 +1,44 @@
+{
+  "base": {
+    "ground": 476
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:tangerine": {
+      "on": "free"
+    },
+    "pic:grape": {
+      "on": "free"
+    },
+    "pic:pineapple": {
+      "on": "free"
+    },
+    "pic:pepper": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 468
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 468
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 468
+      }
+    }
+  },
+  "note": "ground = 노점 탁자 윗면에서 발·벨트 다리·바구니가 놓이는 곳. 그림의 탁자 윗면은 y≈422~472(앞 턱 ≈474). 코드 기준 476 은 앞 턱 끝에 걸려 발·그림자가 턱 밖으로 나갔다 → 468 로 올림(벨트·과일·꼬챙이·캐릭터 한 덩어리)."
+}

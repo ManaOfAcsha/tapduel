@@ -1,0 +1,50 @@
+{
+  "base": {
+    "ground": 566,
+    "stump": 468
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:jar": {
+      "on": "ground",
+      "tol": 8
+    },
+    "pic:hive": {
+      "on": "stump",
+      "tol": 8
+    },
+    "pic:bee": {
+      "on": "free"
+    },
+    "pic:spoon": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 566,
+        "stump": 468
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 566,
+        "stump": 468
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 566,
+        "stump": 468
+      }
+    }
+  },
+  "note": "ground 566 = 꽃밭 아래 풀밭(풀밭은 y≈505 아래 전부). stump 468 = 코드가 그리는 그루터기 윗면(벌집 자리, 그루터기 밑은 풀밭 566). 세 배경에서 캐릭터(뱀·돼지 포함)·꿀병·그루터기 모두 풀밭 위 — 확인, 고칠 것 없음."
+}

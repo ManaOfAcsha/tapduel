@@ -1,0 +1,32 @@
+{
+  "base": {
+    "ground": 540,
+    "field": 300
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "opp": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:drum": {
+      "on": "field",
+      "tol": 12,
+      "shadow": true
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 540,
+        "field": 312
+      },
+      "note": "뱀 옆모습(side)은 몸이 길어 대기 때 상대 얼굴과 겹친다 — 배치가 아니라 캐릭터 그림(뱀 side 자세) 문제. 두 사람 간격은 손바닥이 가운데서 맞닿게 잡혀 있어 벌리지 않았다."
+    }
+  },
+  "note": "ground 540 = 운동장 잔디 앞쪽 흰 줄 근처(잔디는 y≈312 아래 전부). field = 북 받침대 밑: 코드 기준 300 은 학교 건물·울타리 띠 위에 떠 보였다 → 운동장 뒤쪽 가장자리 312 로 내리고 바닥 그림자 추가(박자에 튀는 건 tol 로 허용)."
+}

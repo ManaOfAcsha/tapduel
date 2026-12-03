@@ -1,0 +1,49 @@
+{
+  "base": {
+    "ground": 600,
+    "table": 436
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:acorn": {
+      "on": "table",
+      "tol": 8
+    },
+    "pic:cup": {
+      "on": "free"
+    },
+    "pic:squirrel": {
+      "on": "free"
+    },
+    "pic:wand": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 600,
+        "table": 436
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 600,
+        "table": 436
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 600,
+        "table": 436
+      }
+    }
+  },
+  "note": "그림의 판매대 윗판 = y 426~448, 컵·도토리 밑변 436 → 윗판 한가운데에 얹힘(컵은 들어 올려지므로 검사 제외). 다람쥐는 판매대 뒤(420 아래 가림). 캐릭터 발 600 = 판매대 앞 낙엽·눈 바닥(바닥 띠 553~640) 위. 세 배경 모두 확인 — 고칠 것 없음."
+}

@@ -1,0 +1,43 @@
+{
+  "base": {
+    "ground": 371,
+    "belt": 436
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:sausage": {
+      "on": "belt",
+      "tol": 8
+    },
+    "pic:knife": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 371,
+        "belt": 436
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 371,
+        "belt": 436
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 371,
+        "belt": 436
+      }
+    }
+  },
+  "note": "ground 371 = 코드가 그리는 발판 상자 윗면(발). belt 436 = 코드가 그리는 컨베이어 윗면(소시지 자리). 그림의 조리대 윗면은 y≈470 — 벨트 띠(436~476)와 굴림대(≈494)가 조리대 윗변에 걸쳐 얹혀 한 기계로 읽힌다. 세 배경 확인, 고칠 것 없음. 결과 화면에서 호랑이 꼬리가 오른쪽 가장자리에 살짝 닿음(ME_X=306)."
+}

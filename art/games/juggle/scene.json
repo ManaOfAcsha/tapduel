@@ -1,0 +1,35 @@
+{
+  "base": {
+    "ground": 598
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:ball": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 598
+      }
+    }
+  },
+  "note": "ground 598 = 울타리 앞 잔디밭(잔디는 y≈510~640, 울타리 밑 ≈508). 발은 잔디 한가운데 앞쪽, 그림자 있음 — 세 배경·뱀·돼지 확인, 고칠 것 없음. 공은 떠 있는 것(free)."
+}

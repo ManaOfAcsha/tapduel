@@ -1,0 +1,37 @@
+{
+  "base": {
+    "ground": 505
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:monkey": {
+      "on": "ground",
+      "tol": 8,
+      "shadow": true
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 505
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 505
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 505
+      }
+    }
+  },
+  "note": "무대 마루 = y462(수풀 밑)~540(앞 턱). 발 505 는 마루 한가운데 — 세 배경 모두 눈으로 확인(뱀·돼지 포함). 원숭이에 바닥 그림자 추가."
+}

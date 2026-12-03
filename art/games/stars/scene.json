@@ -1,0 +1,37 @@
+{
+  "base": {
+    "ground": 540
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "pic:sign": {
+      "on": "free"
+    },
+    "pic:star": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 540
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 540
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 540
+      }
+    }
+  },
+  "note": "언덕(풀밭·눈밭)은 y≈455부터. 발 540 = 언덕 위, 세 배경 확인. 팻말은 판 중엔 앞발로 든 막대 끝(free), 결과에선 막대를 땅(≈550, 발 앞)에 꽂는다. 손댄 것 없음."
+}

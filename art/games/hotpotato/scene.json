@@ -1,0 +1,27 @@
+{
+  "base": {
+    "ground": 560
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "opp": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:potato": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 560
+      }
+    }
+  },
+  "note": "ground 560 = 골목 앞 눈밭(눈밭은 y≈330 아래 전부, 앞쪽 눈 둔덕 ≈590). 두 캐릭터 발·그림자 모두 눈 위 — 확인, 고칠 것 없음. 고구마는 손에 들린 것(free)."
+}
