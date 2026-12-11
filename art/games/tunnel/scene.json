@@ -1,0 +1,52 @@
+{
+  "base": {
+    "ground": 600
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "pic:bell": {
+      "on": "free"
+    },
+    "pic:hill": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 600
+      },
+      "place": {
+        "tag:spot": {
+          "dx": -92
+        }
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 600
+      },
+      "place": {
+        "tag:spot": {
+          "dx": -92
+        }
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 600
+      },
+      "place": {
+        "tag:spot": {
+          "dx": -92
+        }
+      }
+    }
+  },
+  "note": "위에서 비스듬히 본 놀이방: 매트(풀색)는 y 150~560, 그 아래 y 560~640 은 마룻바닥. 코드 자리(x 292, y 600)는 그림의 파란 장난감 집을 가리고 오른쪽 아래 블록을 밟고 섰다 → 그리는 x만 92 왼쪽(마룻바닥 빈 곳, x 200)으로 옮김(place 'tag:spot' — 캐릭터·종·효과가 같이 움직인다). 철길·터널·역은 코드가 매트 위에 그리며 판정 그대로."
+}

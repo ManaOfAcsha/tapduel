@@ -1,0 +1,25 @@
+{
+  "base": {
+    "ground": 570
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "opp": {
+      "on": "ground"
+    },
+    "pic:lantern": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 570
+      }
+    }
+  },
+  "note": "한옥 마당 흙바닥은 y≈440부터 화면 끝까지. 두 캐릭터 발 570 = 마당 위. 등불은 줄에 매달림(free). 확인, 손댄 것 없음."
+}

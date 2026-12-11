@@ -1,0 +1,25 @@
+{
+  "base": {
+    "ground": 575
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "opp": {
+      "on": "ground"
+    },
+    "pic:watergun": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 575
+      }
+    }
+  },
+  "note": "잔디는 울타리 밑 y≈545부터. 두 캐릭터 발 575 = 잔디 위(울타리 앞). 물총은 손에 듦(free). 확인, 손댄 것 없음."
+}

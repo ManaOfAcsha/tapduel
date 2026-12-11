@@ -1,0 +1,41 @@
+{
+  "base": {
+    "ground": 592
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:pedestal": {
+      "on": "free"
+    },
+    "pic:button": {
+      "on": "free"
+    },
+    "pic:siren": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 582
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 582
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 582
+      }
+    }
+  },
+  "note": "무대 바닥(마루)은 y 495~597, 그 아래는 무대 앞 턱. 코드 발 위치 592는 바닥 앞 끝에 걸쳐 그림자가 턱으로 떨어졌다 → 그리는 y만 582로 올림(세 배경 같은 구도). 받침대 밑 540은 조명 웅덩이(508~555) 안이라 그대로."
+}

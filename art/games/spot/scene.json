@@ -1,0 +1,55 @@
+{
+  "base": {
+    "ground": 618,
+    "shelf": 318,
+    "shelf2": 474
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 608,
+        "shelf": 318,
+        "shelf2": 470
+      },
+      "place": {
+        "me": {
+          "dy": -10
+        }
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 608,
+        "shelf": 318,
+        "shelf2": 470
+      },
+      "place": {
+        "me": {
+          "dy": -10
+        }
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 608,
+        "shelf": 318,
+        "shelf2": 470
+      },
+      "place": {
+        "me": {
+          "dy": -10
+        }
+      }
+    }
+  },
+  "note": "마루는 y≈568부터. 발은 시간 막대를 피해 608(place.me −10), 확인. 그림의 선반은 둘: 윗면 y318(윗줄 장난감) · y474(아랫줄 장난감) — 장난감 발이 판 윗면에 놓인다. 예전 그림은 윗줄 자리에 벽장이 있고 선반은 y≈382(빈 선반, 아랫줄 장난감 머리가 뚫고 올라옴)이었다 → 벽장을 지우고 그 선반을 318로 올렸다(tools/bgfix.py spot, 원본은 art/raw/bgfix/orig/spot)."
+}

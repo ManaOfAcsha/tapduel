@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="티격태격">
+<meta name="theme-color" content="#ffd84d">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- 글꼴: 픽셀 글꼴 Galmuri11·Galmuri11 Bold(tools/font-galmuri.py, SIL OFL 1.1 — fonts/Galmuri-OFL.txt).
+     게임 글자 + 자주 쓰는 한글 2,350자만 모은 한 파일씩. 판 시작 조건에 들어 있어 판 중간에 글자 모양이 바뀌지 않는다.
+     게임 장면 글씨(art.js label)도 같은 글꼴 — 다른 글꼴은 쓰지 않는다(화면 검사기 concept.font). -->
+<link rel="preload" href="fonts/galmuri11-sub.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/galmuri11b-sub.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="art/ui/panel.png" as="image">
+<link rel="preload" href="art/ui/home_bg.webp" as="image">
+<style>
+@font-face { font-family: "Galmuri11"; src: url("fonts/galmuri11-sub.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Galmuri11B"; src: url("fonts/galmuri11b-sub.woff2") format("woff2"); font-display: block; }
+</style>
+<!-- 첫 화면에 필요한 모듈을 한 번에 요청(가져오기 단계마다 왕복을 기다리지 않게) -->
+<link rel="modulepreload" href="main.js">
+<link rel="modulepreload" href="net.js">
+<link rel="modulepreload" href="link.js">
+<link rel="modulepreload" href="mqtt.js">
+<link rel="modulepreload" href="nearby.js">
+<link rel="modulepreload" href="rng.js">
+<link rel="modulepreload" href="games/catalog.js">
+<link rel="modulepreload" href="games/util.js">
+<link rel="modulepreload" href="games/art.js">
+<link rel="modulepreload" href="pixel.js">
+<link rel="modulepreload" href="fx.js">
+<link rel="modulepreload" href="sfx.js">
+<link rel="modulepreload" href="audio.js">
+<link rel="modulepreload" href="games/chars.js">
+<link rel="modulepreload" href="charsprites.js">
+<link rel="modulepreload" href="games/sim.js">
+<link rel="icon" href="icon.svg">
+<title>티격태격</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage"></canvas>
+
+<section id="home" class="panel">
+  <div class="col">
+    <h1 class="logo"><span>티격태격</span></h1>
+    <p class="sub">버튼 하나로 하는 둘만의 대결</p>
+    <div class="field"><label class="lbl" for="name">닉네임</label><div class="nameRow"><input id="name" maxlength="12" autocomplete="off" placeholder="플레이어"><button id="reroll" type="button" class="btn cream" title="닉네임 새로 뽑기" aria-label="닉네임 새로 뽑기"><img src="art/ui/dice.png" alt=""></button></div></div>
+    <div class="field"><span class="lbl">내 캐릭터 <b id="charName"></b></span><div id="charGrid"></div></div>
+  </div>
+  <div class="col">
+    <button id="create" class="btn peach big" disabled>방 만들기</button>
+    <div class="row">
+      <input id="code" maxlength="4" placeholder="방 코드" autocapitalize="characters" autocomplete="off">
+      <button id="join" class="btn mint" disabled>참가</button>
+    </div>
+    <button id="nearBtn" type="button" class="btn sky hidden">주변 방 찾기</button>
+    <p class="divider"><span>혼자 하기</span></p>
+    <div class="row">
+      <span class="sel"><select id="soloGame"><option value="">전체 게임</option></select></span>
+      <button id="solo" class="btn lilac" disabled>봇과 연습</button>
+    </div>
+    <p id="homeMsg" class="msg"></p>
+    <button type="button" class="howto link"><span>같이 하는 방법 보기</span></button>
+    <a id="shellUpdate" class="link get hidden" href="#"><span>새 앱이 나왔어요 · 눌러서 받기</span></a>
+    <div class="opts" role="group" aria-label="소리·진동 설정"></div>
+  </div>
+</section>
+
+<div id="netStatus" class="net-status hidden" role="status">재연결 중…</div>
+
+<section id="lobby" class="panel hidden">
+  <h2 class="ribbon"><span>방 코드</span></h2>
+  <div id="invite" class="invite">
+    <div id="qrBox" class="qr hidden"><canvas id="qr" width="1" height="1" role="img" aria-label="초대 QR — 친구가 카메라로 찍으면 들어와요"></canvas></div>
+    <div class="inviteSide">
+      <div id="roomCode" class="code" aria-live="polite"></div>
+      <button id="share" class="btn sky">초대 링크 보내기</button>
+    </div>
+  </div>
+  <ul id="playerList"></ul>
+  <button id="ready" class="btn peach big" disabled>준비</button>
+  <p id="lobbyMsg" class="msg"></p>
+  <button id="lobbyHelp" type="button" class="howto link hidden" data-help="direct"><span>친구가 못 들어오나요?</span></button>
+  <div class="opts" role="group" aria-label="소리·진동 설정"></div>
+  <button id="quit" class="btn cream small hidden">처음으로</button>
+</section>
+
+<section id="near" class="panel hidden" role="dialog" aria-labelledby="nearTitle">
+  <h2 id="nearTitle" class="helpTitle">주변 방 찾기</h2>
+  <ul id="nearList" class="nearList"></ul>
+  <p id="nearMsg" class="msg"></p>
+  <button id="nearClose" class="btn cream">닫기</button>
+</section>
+
+<section id="help" class="panel hidden" role="dialog" aria-labelledby="helpTitle">
+  <h2 id="helpTitle" class="helpTitle"></h2>
+  <ol id="helpList" class="helpList"></ol>
+  <p id="helpTip" class="msg helpTip"></p>
+  <p id="helpDiag" class="msg helpDiag hidden"></p>
+  <button id="helpClose" class="btn mint">알겠어요</button>
+</section>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

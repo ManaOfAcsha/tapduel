@@ -1,0 +1,46 @@
+{
+  "base": {
+    "ground": 512
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "pic:bear": {
+      "on": "ground",
+      "tol": 8
+    },
+    "pic:bear2": {
+      "on": "ground",
+      "tol": 8
+    },
+    "pic:snare": {
+      "on": "ground",
+      "tol": 8
+    },
+    "tag:stick": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 512
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 512
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 512
+      }
+    }
+  },
+  "note": "그림의 공터 흙바닥 띠 = y 443~533. 캐릭터 발 512, 곰 밑 516, 작은북 받침 514 → 셋 다 흙바닥 띠 아래쪽 같은 줄에 서 있다. 세 배경 모두 확인 — 고칠 것 없음."
+}

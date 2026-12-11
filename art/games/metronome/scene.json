@@ -1,0 +1,41 @@
+{
+  "base": {
+    "ground": 520
+  },
+  "actors": {
+    "me": {
+      "on": "ground"
+    },
+    "pic:metronome": {
+      "on": "ground",
+      "tol": 8
+    },
+    "pic:cloth": {
+      "on": "free"
+    },
+    "tag:baton": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 520
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 520
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 520
+      }
+    }
+  },
+  "note": "마룻바닥은 걸레받이 아래 y≈420부터 화면 끝까지. 캐릭터 발 520·메트로놈 밑 524 모두 마루 위(깔개 오른쪽) — 세 배경·4캐릭터 눈으로 확인, 손댄 것 없음."
+}

@@ -1,0 +1,40 @@
+{
+  "base": {
+    "ground": 488
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:toaster": {
+      "on": "ground",
+      "tol": 8,
+      "shadow": true
+    },
+    "pic:bread": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 488
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 488
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 488
+      }
+    }
+  },
+  "note": "그림의 조리대는 정면에서 본 모양: 나무 상판 윗면 y 476~497(깊이 22px, x 30~화면 오른쪽 끝), 앞 마구리 498~509. 예전 그림은 x 288~ 이 개수대+수도꼭지라 캐릭터(x 258) 오른발이 개수대 턱에 걸리고 수도꼭지가 등에 붙었다 → 개수대·수도꼭지를 지우고 상판·타일을 이었다(tools/bgfix.py toast). 서는 줄 = 상판 윗면 488(세 배경 같은 구도). 토스터(폭 160)는 밑변 490 로 상판 위에 다 들어오고 납작한 접지 그림자를 깐다."
+}

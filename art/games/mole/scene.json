@@ -1,0 +1,43 @@
+{
+  "base": {
+    "ground": 592
+  },
+  "actors": {
+    "me": {
+      "on": "free"
+    },
+    "pic:hole": {
+      "on": "free"
+    },
+    "pic:mole": {
+      "on": "free"
+    },
+    "pic:bombmole": {
+      "on": "free"
+    },
+    "tag:mallet": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 592
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 592
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 592
+      }
+    }
+  },
+  "note": "그림의 잔디밭은 울타리 밑 y≈290부터 화면 아래까지 평평하다. 구멍 3개(밑 434·434·542)와 대기 자리(발 592)가 모두 잔디 안이고 캐릭터 그림자도 있다. 캐릭터가 구멍마다 옮겨 다녀서 선 검사는 제외. 세 배경 모두 확인 — 고칠 것 없음."
+}

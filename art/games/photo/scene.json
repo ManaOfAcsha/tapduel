@@ -1,0 +1,45 @@
+{
+  "base": {
+    "ground": 608
+  },
+  "actors": {
+    "me": {
+      "on": "ground",
+      "air": true
+    },
+    "pic:bush": {
+      "on": "free"
+    },
+    "pic:camera": {
+      "on": "free"
+    },
+    "pic:critter": {
+      "on": "free"
+    },
+    "pic:bush_snow": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 608
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 608
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 608
+      },
+      "note": "눈밭: 덤불은 눈 얹은 그림(bush_snow)으로 바꿔 그린다(photo.js bushKey). 배경에는 덤불 셋 밑 눈 그늘을 넣었고, 깨져 있던 풀 두 포기·검붉은 언덕 선을 고쳤다(tools/bgfix.py photo)."
+    }
+  },
+  "note": "들판은 y 355~640. 나는 화면 아래 앞쪽 덤불(밑 652) 뒤에 숨어 카메라를 든 구도라 발(608)은 덤불에 가려 안 보인다 — 의도된 가림. 뷰파인더 속 덤불 셋(밑 444)은 들판 위 — 확인, 그대로 둠."
+}

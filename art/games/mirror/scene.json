@@ -1,0 +1,38 @@
+{
+  "base": {
+    "ground": 422,
+    "floor": 600
+  },
+  "actors": {
+    "me": {
+      "on": "free"
+    },
+    "pic:frame": {
+      "on": "free"
+    }
+  },
+  "variants": {
+    "bg": {
+      "src": "hand",
+      "lines": {
+        "ground": 422,
+        "floor": 586
+      }
+    },
+    "bg2": {
+      "src": "hand",
+      "lines": {
+        "ground": 422,
+        "floor": 586
+      }
+    },
+    "bg3": {
+      "src": "hand",
+      "lines": {
+        "ground": 422,
+        "floor": 586
+      }
+    }
+  },
+  "note": "거울 속 캐릭터(422, 거울 속 바닥)와 앞의 캐릭터 둘 다 me 로 그려져 선 검사는 제외(free). 연습실 마루는 y≈440~587, 그 아래는 마루 앞턱(어두운 띠). 앞 캐릭터 발이 코드값 600 = 앞턱 위에 걸쳐 있어 마루 끝 586 으로 올려 그린다(floor 선, 그리기 전용). 거울 받침은 발자국 판 뒤에 가려짐."
+}
